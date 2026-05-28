@@ -17,6 +17,7 @@ ul{
 }
 .li_button{
   background-color: rgba(183, 0, 255, 0.356);
+  color: white;
   width: 30pc;
   height: 5pc;
   border-radius: 8%;
